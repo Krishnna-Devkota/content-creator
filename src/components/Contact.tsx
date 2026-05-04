@@ -46,7 +46,7 @@ export function Contact() {
           }}
         >
           <a
-            href="https://wa.me/"
+            href="https://wa.me/9779861799659"
             target="_blank"
             rel="noopener noreferrer"
             className="liquid-glass"
@@ -77,7 +77,7 @@ export function Contact() {
             WhatsApp
           </a>
           <a
-            href="mailto:hello@krishnna.com"
+            href="mailto:krishdeeves2005@gmail.com"
             className="liquid-glass"
             style={{
               display: "inline-flex",

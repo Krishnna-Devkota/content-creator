@@ -13,9 +13,8 @@ export default function Home() {
         <Hero />
         <About />
         <Reels />
-
         <Contact />
-      </main>
+      </main>``
       <Footer />
     </>
   );
